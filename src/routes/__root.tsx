@@ -78,7 +78,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "theme-color", content: "#0A0A0A" },
-      { title: "Alen Blekic — AI Automation Engineer" },
+      { title: "Alen Blekic" },
       {
         name: "description",
         content:
@@ -88,6 +88,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "Alen Blekic" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Alen Blekic" },
+      { name: "twitter:title", content: "Alen Blekic" },
+      { name: "description", content: "Alen's AI Hub is a professional Swedish portfolio website showcasing AI Automation Engineer expertise." },
+      { property: "og:description", content: "Alen's AI Hub is a professional Swedish portfolio website showcasing AI Automation Engineer expertise." },
+      { name: "twitter:description", content: "Alen's AI Hub is a professional Swedish portfolio website showcasing AI Automation Engineer expertise." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2346fa1a-52ae-40f0-90b8-8efec0c106b5/id-preview-865097ac--9b3c605e-d80d-4c03-b893-221f62dd0f37.lovable.app-1780428975485.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/2346fa1a-52ae-40f0-90b8-8efec0c106b5/id-preview-865097ac--9b3c605e-d80d-4c03-b893-221f62dd0f37.lovable.app-1780428975485.png" },
     ],
     links: [
       {
