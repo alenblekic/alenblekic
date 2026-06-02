@@ -55,7 +55,7 @@ export const Route = createFileRoute("/")({
           jobTitle: "AI Automation Engineer & IT-Drifttekniker",
           address: {
             "@type": "PostalAddress",
-            addressLocality: "Åstorp",
+            addressLocality: "Helsingborg",
             addressCountry: "SE",
           },
           email: "alenblekic2@gmail.com",
@@ -170,7 +170,7 @@ function Home() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-foreground/60 opacity-75" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-foreground" />
               </span>
-              Tillgänglig för uppdrag · Åstorp, Sverige
+              Tillgänglig för uppdrag · Helsingborg, Sverige
             </div>
 
             <h1 className="mt-8 text-5xl md:text-7xl font-semibold tracking-tight text-gradient max-w-4xl">
@@ -424,7 +424,7 @@ function Home() {
           {[
             { icon: Mail, label: "E-post", value: "alenblekic2@gmail.com", href: "mailto:alenblekic2@gmail.com" },
             { icon: Phone, label: "Telefon", value: "+46 706 95 88 39", href: "tel:+46706958839" },
-            { icon: MapPin, label: "Plats", value: "Åstorp, Sverige", href: null },
+            { icon: MapPin, label: "Plats", value: "Helsingborg, Sverige", href: null },
           ].map(({ icon: Icon, label, value, href }) => {
             const inner = (
               <div className="card-elevated hover-lift h-full rounded-2xl p-6">
