@@ -417,8 +417,8 @@ function Home() {
       <Section
         id="kontakt"
         eyebrow="Kontakt"
-        title="Låt oss bygga något smart"
-        description="Öppen för uppdrag, samarbeten och samtal kring AI-automation."
+        title="Öppen för uppdrag och samarbeten kring AI-automation."
+        description=""
       >
         <div className="grid gap-5 sm:grid-cols-3">
           {[
