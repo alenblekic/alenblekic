@@ -206,7 +206,7 @@ function Home() {
         title="Teknisk specialist inom AI-drivna arbetsflöden"
       >
         <div className="grid gap-6 md:grid-cols-3">
-          <div className="card-elevated rounded-2xl p-7 md:col-span-2">
+          <div className="card-elevated hover-lift rounded-2xl p-7 md:col-span-2">
             <p className="text-foreground/90 leading-relaxed">
               Motiverad och snabblärd teknisk specialist med erfarenhet av att
               bygga modulära AI-assisterade workflows och automatiserade
@@ -223,7 +223,7 @@ function Home() {
               framtidens intelligenta system.
             </p>
           </div>
-          <div className="card-elevated rounded-2xl p-7">
+          <div className="card-elevated hover-lift rounded-2xl p-7">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
               Styrkor
             </p>
@@ -336,7 +336,7 @@ function Home() {
 
       {/* Utbildning */}
       <Section id="utbildning" eyebrow="Utbildning" title="Akademisk bakgrund">
-        <div className="card-elevated rounded-2xl p-7 max-w-3xl">
+        <div className="card-elevated hover-lift rounded-2xl p-7 max-w-3xl">
           <div className="flex items-start gap-4">
             <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-surface-elevated">
               <GraduationCap className="h-5 w-5" strokeWidth={1.5} />
@@ -393,7 +393,7 @@ function Home() {
           ))}
         </div>
 
-        <div className="mt-10 card-elevated rounded-2xl p-7 max-w-3xl">
+        <div className="mt-10 card-elevated hover-lift rounded-2xl p-7 max-w-3xl">
           <div className="flex items-center gap-3">
             <Languages className="h-5 w-5 text-muted-foreground" strokeWidth={1.5} />
             <h3 className="text-base font-semibold">Språk</h3>
@@ -452,7 +452,7 @@ function Home() {
 
       {/* Ladda ner CV */}
       <section className="mx-auto max-w-6xl px-6 pb-24">
-        <div className="card-elevated relative overflow-hidden rounded-3xl p-10 md:p-14 text-center">
+        <div className="card-elevated hover-lift relative overflow-hidden rounded-3xl p-10 md:p-14 text-center">
           <div className="absolute inset-0 grid-bg opacity-60 pointer-events-none" />
           <div className="relative">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
