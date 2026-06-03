@@ -17,7 +17,39 @@ import {
   Sparkles,
   Cog,
   ShieldCheck,
+  Cpu,
+  Network,
+  TrendingUp,
 } from "lucide-react";
+
+// Official Microsoft Azure logo (simplified SVG)
+const AzureIcon = ({ className }: { className?: string }) => (
+  <svg
+    className={className}
+    viewBox="0 0 96 96"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <defs>
+      <linearGradient id="azureGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#0078D4" />
+        <stop offset="100%" stopColor="#5EA0EF" />
+      </linearGradient>
+    </defs>
+    <path
+      fill="url(#azureGrad)"
+      d="M33.34 6.34h25.36L32.4 84.77a4 4 0 0 1-3.79 2.72H8.87a4 4 0 0 1-3.79-5.28L29.55 9.06a4 4 0 0 1 3.79-2.72z"
+    />
+    <path
+      fill="#0078D4"
+      d="M70.13 59.41H29.92a1.85 1.85 0 0 0-1.26 3.2l25.83 24.1a4.03 4.03 0 0 0 2.75 1.08h22.78z"
+    />
+    <path
+      fill="url(#azureGrad)"
+      d="M66.46 9.06a4 4 0 0 0-3.78-2.72H33.64a4 4 0 0 1 3.78 2.72l24.47 73.15a4 4 0 0 1-3.78 5.28h29.04a4 4 0 0 0 3.78-5.28z"
+    />
+  </svg>
+);
 import { Nav } from "@/components/Nav";
 import { Section } from "@/components/Section";
 
@@ -138,12 +170,12 @@ const projects = [
 ];
 
 const learning = [
-  { icon: Cloud, label: "Azure AI Services" },
-  { icon: ShieldCheck, label: "Azure AI Fundamentals" },
-  { icon: Cog, label: "AI Automation Architecture" },
-  { icon: Workflow, label: "Workflow Orchestration" },
-  { icon: Brain, label: "LLM-baserade system" },
-  { icon: Sparkles, label: "Skalbara automationslösningar" },
+  { icon: AzureIcon, label: "Azure AI Services", azure: true },
+  { icon: AzureIcon, label: "Azure AI Fundamentals", azure: true },
+  { icon: Cpu, label: "AI Automation Architecture" },
+  { icon: Network, label: "Workflow Orchestration" },
+  { icon: Bot, label: "LLM-baserade system" },
+  { icon: TrendingUp, label: "Skalbara automationslösningar" },
 ];
 
 const highlights = [
@@ -379,16 +411,19 @@ function Home() {
         title="Kompetensutveckling & framtidens system"
         description="Aktiv specialisering inom Azure AI och skalbara automationsarkitekturer."
       >
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {learning.map(({ icon: Icon, label }) => (
+        <div className="flex flex-wrap gap-3">
+          {learning.map(({ icon: Icon, label, azure }) => (
             <div
               key={label}
-              className="card-elevated hover-lift flex items-center gap-3 rounded-xl p-5"
+              className="card-elevated hover-lift inline-flex items-center gap-2.5 rounded-full border border-border bg-surface-elevated/60 pl-3 pr-5 py-2.5 transition-all duration-300 ease-out hover:-translate-y-0.5"
             >
-              <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface-elevated">
-                <Icon className="h-4 w-4" strokeWidth={1.5} />
-              </div>
-              <span className="text-sm font-medium">{label}</span>
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/60">
+                <Icon
+                  className={`h-4 w-4 ${azure ? "" : "text-foreground/80"}`}
+                  strokeWidth={1.75}
+                />
+              </span>
+              <span className="text-sm font-medium tracking-tight">{label}</span>
             </div>
           ))}
         </div>
