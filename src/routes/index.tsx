@@ -189,7 +189,7 @@ function Home() {
               {highlights.map((h) => (
                 <li
                   key={h}
-                  className="rounded-full border border-border bg-surface px-3 py-1.5 text-xs text-muted-foreground"
+                  className="rounded-full border border-border bg-surface px-3 py-1.5 text-xs text-muted-foreground transition-all duration-[350ms] ease-out hover:scale-[1.06] hover:-rotate-[2deg] hover:border-foreground/25 hover:bg-surface-elevated hover:text-foreground hover:shadow-[0_0_24px_-4px_rgba(255,255,255,0.12),0_8px_16px_-4px_rgba(0,0,0,0.35)] cursor-default will-change-transform"
                 >
                   {h}
                 </li>
