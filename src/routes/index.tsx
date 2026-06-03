@@ -393,7 +393,7 @@ function Home() {
           ))}
         </div>
 
-        <div className="mt-10 card-elevated rounded-2xl p-7 max-w-3xl">
+        <div className="mt-10 card-elevated hover-lift rounded-2xl p-7 max-w-3xl">
           <div className="flex items-center gap-3">
             <Languages className="h-5 w-5 text-muted-foreground" strokeWidth={1.5} />
             <h3 className="text-base font-semibold">Språk</h3>
