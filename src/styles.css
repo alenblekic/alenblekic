@@ -80,14 +80,28 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
+    font-weight: 400;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
     -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
     background-image:
       radial-gradient(ellipse 1200px 600px at 50% -200px, oklch(0.22 0.01 250 / 0.4), transparent 60%),
       radial-gradient(ellipse 800px 400px at 80% 20%, oklch(0.2 0.01 280 / 0.15), transparent 70%);
     background-attachment: fixed;
   }
 
-  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+  }
+  h3, h4 { font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
+  h5, h6 { font-weight: 600; letter-spacing: -0.015em; }
+
+  small, .text-xs, .text-sm { letter-spacing: 0.01em; }
 
   ::selection { background: oklch(0.75 0.02 250 / 0.3); color: var(--color-foreground); }
 }
