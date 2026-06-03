@@ -452,7 +452,7 @@ function Home() {
 
       {/* Ladda ner CV */}
       <section className="mx-auto max-w-6xl px-6 pb-24">
-        <div className="card-elevated relative overflow-hidden rounded-3xl p-10 md:p-14 text-center">
+        <div className="card-elevated hover-lift relative overflow-hidden rounded-3xl p-10 md:p-14 text-center">
           <div className="absolute inset-0 grid-bg opacity-60 pointer-events-none" />
           <div className="relative">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
