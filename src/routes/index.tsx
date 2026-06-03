@@ -411,16 +411,19 @@ function Home() {
         title="Kompetensutveckling & framtidens system"
         description="Aktiv specialisering inom Azure AI och skalbara automationsarkitekturer."
       >
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {learning.map(({ icon: Icon, label }) => (
+        <div className="flex flex-wrap gap-3">
+          {learning.map(({ icon: Icon, label, azure }) => (
             <div
               key={label}
-              className="card-elevated hover-lift flex items-center gap-3 rounded-xl p-5"
+              className="card-elevated hover-lift inline-flex items-center gap-2.5 rounded-full border border-border bg-surface-elevated/60 pl-3 pr-5 py-2.5 transition-all duration-300 ease-out hover:-translate-y-0.5"
             >
-              <div className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface-elevated">
-                <Icon className="h-4 w-4" strokeWidth={1.5} />
-              </div>
-              <span className="text-sm font-medium">{label}</span>
+              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/60">
+                <Icon
+                  className={`h-4 w-4 ${azure ? "" : "text-foreground/80"}`}
+                  strokeWidth={1.75}
+                />
+              </span>
+              <span className="text-sm font-medium tracking-tight">{label}</span>
             </div>
           ))}
         </div>
