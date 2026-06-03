@@ -423,7 +423,7 @@ function Home() {
           strokeWidth={1.75}
         />
       </span>
-      <span className="text-sm font-medium tracking-tight whitespace-nowrap">{label}</span>
+      <span className="text-xs font-medium tracking-tight whitespace-nowrap">{label}</span>
     </div>
   ))}
 </div>
