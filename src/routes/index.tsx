@@ -17,7 +17,39 @@ import {
   Sparkles,
   Cog,
   ShieldCheck,
+  Cpu,
+  Network,
+  TrendingUp,
 } from "lucide-react";
+
+// Official Microsoft Azure logo (simplified SVG)
+const AzureIcon = ({ className }: { className?: string }) => (
+  <svg
+    className={className}
+    viewBox="0 0 96 96"
+    xmlns="http://www.w3.org/2000/svg"
+    aria-hidden="true"
+  >
+    <defs>
+      <linearGradient id="azureGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stopColor="#0078D4" />
+        <stop offset="100%" stopColor="#5EA0EF" />
+      </linearGradient>
+    </defs>
+    <path
+      fill="url(#azureGrad)"
+      d="M33.34 6.34h25.36L32.4 84.77a4 4 0 0 1-3.79 2.72H8.87a4 4 0 0 1-3.79-5.28L29.55 9.06a4 4 0 0 1 3.79-2.72z"
+    />
+    <path
+      fill="#0078D4"
+      d="M70.13 59.41H29.92a1.85 1.85 0 0 0-1.26 3.2l25.83 24.1a4.03 4.03 0 0 0 2.75 1.08h22.78z"
+    />
+    <path
+      fill="url(#azureGrad)"
+      d="M66.46 9.06a4 4 0 0 0-3.78-2.72H33.64a4 4 0 0 1 3.78 2.72l24.47 73.15a4 4 0 0 1-3.78 5.28h29.04a4 4 0 0 0 3.78-5.28z"
+    />
+  </svg>
+);
 import { Nav } from "@/components/Nav";
 import { Section } from "@/components/Section";
 
