@@ -223,7 +223,7 @@ function Home() {
               framtidens intelligenta system.
             </p>
           </div>
-          <div className="card-elevated rounded-2xl p-7">
+          <div className="card-elevated hover-lift rounded-2xl p-7">
             <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
               Styrkor
             </p>
