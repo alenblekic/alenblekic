@@ -411,22 +411,22 @@ function Home() {
         title="Kompetensutveckling & framtidens system"
         description="Aktiv specialisering inom Azure AI och skalbara automationsarkitekturer."
       >
-        <div className="flex flex-wrap gap-3">
-          {learning.map(({ icon: Icon, label, azure }) => (
-            <div
-              key={label}
-              className="card-elevated hover-lift inline-flex items-center gap-2.5 rounded-full border border-border bg-surface-elevated/60 pl-3 pr-5 py-2.5 transition-all duration-300 ease-out hover:-translate-y-0.5"
-            >
-              <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/60">
-                <Icon
-                  className={`h-4 w-4 ${azure ? "" : "text-foreground/80"}`}
-                  strokeWidth={1.75}
-                />
-              </span>
-              <span className="text-sm font-medium tracking-tight">{label}</span>
-            </div>
-          ))}
-        </div>
+        <div className="flex gap-3 overflow-x-auto pb-4 flex-nowrap">
+  {learning.map(({ icon: Icon, label, azure }) => (
+    <div
+      key={label}
+      className="card-elevated hover-lift inline-flex items-center gap-2.5 rounded-full border border-border bg-surface-elevated/60 pl-3 pr-5 py-2.5 transition-all duration-300 ease-out hover:-translate-y-0.5 shrink-0"
+    >
+      <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-background/60">
+        <Icon
+          className={`h-4 w-4 ${azure ? "" : "text-foreground/80"}`}
+          strokeWidth={1.75}
+        />
+      </span>
+      <span className="text-sm font-medium tracking-tight whitespace-nowrap">{label}</span>
+    </div>
+  ))}
+</div>
 
         <div className="mt-10 card-elevated hover-lift rounded-2xl p-7 max-w-3xl">
           <div className="flex items-center gap-3">
