@@ -336,7 +336,7 @@ function Home() {
 
       {/* Utbildning */}
       <Section id="utbildning" eyebrow="Utbildning" title="Akademisk bakgrund">
-        <div className="card-elevated rounded-2xl p-7 max-w-3xl">
+        <div className="card-elevated hover-lift rounded-2xl p-7 max-w-3xl">
           <div className="flex items-start gap-4">
             <div className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-border bg-surface-elevated">
               <GraduationCap className="h-5 w-5" strokeWidth={1.5} />
