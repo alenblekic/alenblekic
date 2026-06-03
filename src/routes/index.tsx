@@ -175,7 +175,6 @@ const learning = [
   { icon: Cpu, label: "AI Automation Architecture" },
   { icon: Network, label: "Workflow Orchestration" },
   { icon: Bot, label: "LLM-baserade system" },
-  { icon: TrendingUp, label: "Skalbara automationslösningar" },
 ];
 
 const highlights = [
