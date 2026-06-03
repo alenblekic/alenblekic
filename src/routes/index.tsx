@@ -206,7 +206,7 @@ function Home() {
         title="Teknisk specialist inom AI-drivna arbetsflöden"
       >
         <div className="grid gap-6 md:grid-cols-3">
-          <div className="card-elevated rounded-2xl p-7 md:col-span-2">
+          <div className="card-elevated hover-lift rounded-2xl p-7 md:col-span-2">
             <p className="text-foreground/90 leading-relaxed">
               Motiverad och snabblärd teknisk specialist med erfarenhet av att
               bygga modulära AI-assisterade workflows och automatiserade
