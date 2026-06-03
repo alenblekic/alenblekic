@@ -411,7 +411,7 @@ function Home() {
         title="Kompetensutveckling & framtidens system"
         description="Aktiv specialisering inom Azure AI och skalbara automationsarkitekturer."
       >
-        <div className="flex gap-3 overflow-x-auto pb-4 flex-nowrap">
+        <div className="flex gap-3 overflow-x-auto pb-4 flex-nowrap scrollbar-none">
   {learning.map(({ icon: Icon, label, azure }) => (
     <div
       key={label}
