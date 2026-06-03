@@ -170,12 +170,12 @@ const projects = [
 ];
 
 const learning = [
-  { icon: Cloud, label: "Azure AI Services" },
-  { icon: ShieldCheck, label: "Azure AI Fundamentals" },
-  { icon: Cog, label: "AI Automation Architecture" },
-  { icon: Workflow, label: "Workflow Orchestration" },
-  { icon: Brain, label: "LLM-baserade system" },
-  { icon: Sparkles, label: "Skalbara automationslösningar" },
+  { icon: AzureIcon, label: "Azure AI Services", azure: true },
+  { icon: AzureIcon, label: "Azure AI Fundamentals", azure: true },
+  { icon: Cpu, label: "AI Automation Architecture" },
+  { icon: Network, label: "Workflow Orchestration" },
+  { icon: Bot, label: "LLM-baserade system" },
+  { icon: TrendingUp, label: "Skalbara automationslösningar" },
 ];
 
 const highlights = [
